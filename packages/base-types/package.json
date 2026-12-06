@@ -1,6 +1,11 @@
 {
   "name": "@atls/base-types",
   "version": "0.0.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/ql.git",
+    "directory": "packages/base-types"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
